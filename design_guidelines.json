@@ -1,0 +1,168 @@
+{
+  "project_name": "TailorFlow ERP",
+  "theme_and_archetype": {
+    "theme": "Light Workspace with Dark Sidebar",
+    "archetype": "Archetype 5 (Luxury) + Archetype 4 (Swiss & High-Contrast)",
+    "description": "Premium bespoke menswear ERP blending fintech precision with sartorial elegance. Avoids generic SaaS looks. Uses stark contrast, tactile surfaces, glassmorphism, and a rich gold accent to feel like software worth ₹50 lakh+."
+  },
+  "color_tokens": {
+    "background": {
+      "workspace": "#FDFBF7",
+      "sidebar": "#121212",
+      "surface": "#FFFFFF",
+      "surface_hover": "#F5F3EF"
+    },
+    "text": {
+      "primary": "#1A1A1A",
+      "secondary": "#6B6B6B",
+      "sidebar_primary": "#FFFFFF",
+      "sidebar_secondary": "#888888",
+      "on_accent": "#FFFFFF"
+    },
+    "accent": {
+      "gold_primary": "#B68D40",
+      "gold_hover": "#957332",
+      "gold_light": "rgba(182, 141, 64, 0.1)"
+    },
+    "border": {
+      "light": "#EAE7E0",
+      "dark": "#2A2A2A"
+    },
+    "status": {
+      "success": "#2E7D32",
+      "warning": "#F57C00",
+      "danger": "#D32F2F",
+      "info": "#0288D1"
+    },
+    "charts": [
+      "#121212",
+      "#B68D40",
+      "#6B6B6B",
+      "#EAE7E0",
+      "#957332"
+    ]
+  },
+  "typography": {
+    "font_families": {
+      "headings": "Playfair Display, serif",
+      "body": "Outfit, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl lg:text-5xl font-headings tracking-tight",
+      "h2": "text-2xl lg:text-3xl font-headings tracking-tight",
+      "h3": "text-xl font-headings",
+      "body": "text-sm md:text-base font-body",
+      "small": "text-xs font-body tracking-wider uppercase"
+    },
+    "instructions": "DO NOT use Inter or Roboto. Use 'Playfair Display' for all numerical KPI values and major headings to give a high-end bespoke feel. Use 'Outfit' for UI elements, labels, and tables."
+  },
+  "layout_spacing": {
+    "grid_system": "Bento-style grids for dashboard metrics. Wide gaps (gap-6 to gap-8) for breathing room.",
+    "containers": "Generous padding (p-6, p-8) inside cards.",
+    "radius": "rounded-xl for cards, rounded-2xl for main workspace wrapper if floating, rounded-md for small buttons.",
+    "shadows": {
+      "card_default": "shadow-[0_8px_30px_rgba(0,0,0,0.04)]",
+      "card_hover": "shadow-[0_20px_40px_rgba(0,0,0,0.08)]",
+      "dropdown": "shadow-[0_10px_40px_rgba(0,0,0,0.1)]"
+    }
+  },
+  "component_guidelines": {
+    "sidebar": "Deep charcoal (#121212) background. Links are muted grey, turning pure white with a gold (#B68D40) left-border accent when active.",
+    "cards": "Pure white (#FFFFFF) background, 1px subtle border (#EAE7E0), soft shadow. No gradients.",
+    "buttons": "Primary CTA uses Gold (#B68D40) with pure white text. Secondary buttons are pure white with 1px border and text-primary. Hover states must shift contrast.",
+    "glassmorphism": "Used for sticky headers, order wizard progress bars, and modal overlays. Use 'backdrop-blur-xl bg-white/70' (or bg-black/60 for dark contexts) with a 1px inner border.",
+    "tables": "Clean, generous row height (h-16). Borders only on the bottom of rows (border-b border-light). No vertical borders.",
+    "kanban_board": "Columns have slight grey background (#F5F3EF), draggable cards are pure white with left border color-coded by status."
+  },
+  "motion_interactions": {
+    "general": "Smooth, deliberate transitions. transition-all duration-300 ease-in-out.",
+    "kanban": "Use Framer Motion for spring-based drag and drop.",
+    "wizard": "AnimatePresence to slide (x: 20) and fade (opacity: 0) between the 6 steps.",
+    "hover": "Cards lift slightly (-translate-y-1) and shadow deepens. Fabric items scale up background images slightly."
+  },
+  "media_assets": {
+    "fabric_inventory": [
+      {
+        "url": "https://images.unsplash.com/photo-1671624756418-22126da50dc3",
+        "description": "Green textured fabric roll",
+        "category": "fabric"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1601056639638-c53c50e13ead",
+        "description": "Red and black striped textile",
+        "category": "fabric"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1636716018960-eb737dccb185",
+        "description": "Gray tailored carpet/fabric",
+        "category": "fabric"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1604690078253-f73b6fbfcbd1",
+        "description": "Blue denim/suit textile",
+        "category": "fabric"
+      }
+    ],
+    "style_configurator": [
+      {
+        "url": "https://images.unsplash.com/photo-1515736076039-a3ca66043b27",
+        "description": "Gray notched lapel suit jacket",
+        "category": "style_detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e",
+        "description": "Black suit jacket bespoke",
+        "category": "style_detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522968439036-e6338d0ed84f",
+        "description": "Man in black suit jacket detail",
+        "category": "style_detail"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1611937663641-5cef5189d71b",
+        "description": "Green suit jacket detail",
+        "category": "style_detail"
+      }
+    ],
+    "dashboard_measurements": [
+      {
+        "url": "https://images.pexels.com/photos/6766234/pexels-photo-6766234.jpeg",
+        "description": "Professional tailor measuring bespoke suit",
+        "category": "tailor_action"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1633655442356-ab2dbc69c772",
+        "description": "Tailor working on cloth",
+        "category": "tailor_action"
+      }
+    ],
+    "avatars": [
+      {
+        "url": "https://images.unsplash.com/photo-1560250097-0b93528c311a",
+        "description": "Professional man avatar 1",
+        "category": "customer_avatar"
+      },
+      {
+        "url": "https://images.pexels.com/photos/20157010/pexels-photo-20157010.jpeg",
+        "description": "Professional man avatar 2",
+        "category": "customer_avatar"
+      }
+    ]
+  },
+  "testing": {
+    "attributes": "ALL interactive and key informational elements MUST include a data-testid attribute (e.g., data-testid='new-order-btn')."
+  },
+  "instructions_to_main_agent": [
+    "Build a HIGH-FIDELITY, clickable prototype in React with Tailwind CSS and shadcn/ui.",
+    "Do NOT build a real backend. Mock all data locally in JSON objects.",
+    "Implement React Router for Sidebar navigation: Dashboard, Customers, New Order, Fabric Inventory, Measurements, Style Configurator, Production, Calendar, Reports, Settings.",
+    "Ensure the fonts (Playfair Display, Outfit) are imported via Google Fonts in index.html or global CSS.",
+    "The 6-step New Order Wizard MUST be fully functional in state (Customer -> Garment -> Fabric -> Measurements -> Style Configurator -> Review).",
+    "Production Kanban Board must have draggable cards using Framer Motion or similar.",
+    "Use Recharts for the Reports page. Use the predefined chart colors array.",
+    "Include 'data-testid' on every button, link, tab, and form input to ensure automated testing passes.",
+    "The UI should feel premium: use generous whitespace, accurate typography scales, and the dark sidebar / light workspace paradigm."
+  ]
+}
